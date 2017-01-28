@@ -2,6 +2,8 @@
 
 ## 1. Make sure you have an account that can be used for publishing
 
+1. If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa).
+
 ## 2. Create and publish your gpg public key
 
 1. install `gpg2` and make sure it is on your `PATH`
