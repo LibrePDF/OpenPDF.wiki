@@ -2,7 +2,7 @@
 
 ## 1. Make sure you have an account that can be used for publishing
 
-1. If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa).
+1. If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa). You will use your username and password to sign files and upload them to the OSSRH Repository.
 
 ## 2. Create and publish your gpg public key
 
