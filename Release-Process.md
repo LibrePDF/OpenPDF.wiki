@@ -1,4 +1,4 @@
-# How to publish a release of OpenPDF to Maven Central
+# How to publish a release of LibrePDF/OpenPDF to Maven Central
 
 ## 1. Make sure you have an account that can be used for publishing
 
