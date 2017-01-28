@@ -2,7 +2,7 @@
 
 ## 1. Make sure you have an account that can be used for publishing
 
-## 2. Create and publish your pgp keys
+## 2. Create and publish your gpg public key
 
 1. install `gpg2` and make sure it is on your `PATH`
 2. If you don't already have a key, create a key with `gpg2 --gen-key`, use your email and full name, and a secure passphrase.
