@@ -1,8 +1,10 @@
 # How to publish a release of LibrePDF/OpenPDF to Maven Central
 
-## First, make sure you have a JIRA account
+## First, make sure you have a JIRA account with publishing permission
 
 If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa). You will use your username and password to sign files and upload them to the OSSRH Repository.
+
+Currently, @bengolder and @andreasrosdal are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
 
 ## Second, create and publish your public pgp key
 
@@ -12,6 +14,3 @@ If you don't already have a Sonatype JIRA login, then [register to create a new 
 4. Upload your public key to a keyserver. For example, `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys 3806A4CD`, where `3806A4CD` is the ID of your public key. It will take 5-30 minutes for the key to become available on the server.
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
-## 3. Make sure there is an OSSRH Repository to publish to
-
-## Make sure you have permission to publish to the `com.github.librepdf.openpdf` namespace
