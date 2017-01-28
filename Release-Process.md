@@ -4,7 +4,7 @@
 
 If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa). You will use your username and password to sign files and upload them to the OSSRH Repository.
 
-## Second, create and publish your pgp public key
+## Second, create and publish your public pgp key
 
 1. install `gpg2` and make sure it is on your `PATH`
 2. If you don't already have a key, create a key with `gpg2 --gen-key`, use your email and full name, and a secure passphrase.
