@@ -36,7 +36,7 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
 
-## Publish the release
+## Finally, publish the release
 
 Assuming you have the repository installed and you're able to build it successfully, the final steps are pretty straightforward.
 
