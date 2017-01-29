@@ -38,9 +38,9 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 
 ## Finally, publish the release
 
-Assuming you have the repository installed and you're able to build it successfully, the final steps are pretty straightforward.
+Assuming you have the repository installed and you're able to build it successfully, there are only two more steps.
 
-### First, make a staging release
+First, make a staging release
 
 ```sh
 mvn clean deploy
