@@ -91,4 +91,4 @@ Finally, update all the `pom.xml` files once again to use the new version (with 
 - `pdf-toolbox/pom.xml`
 - `pdf-xml/pom.xml`
 
-**You're done!!**
+**Commit and push these changes and you're done!!**
