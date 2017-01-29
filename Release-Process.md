@@ -35,8 +35,31 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
+## Third, Update version and tag the release
 
-## Finally, publish the release
+Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
+
+- `pom.xml`
+- `openpdf/pom.xml`
+- `pdf-html/pom.xml`
+- `pdf-rtf/pom.xml`
+- `pdf-swing/pom.xml`
+- `pdf-toolbox/pom.xml`
+- `pdf-xml/pom.xml`
+
+Commit your changes, then add a tag with the new version number (obviously you should use change the version number in this example)
+
+```sh
+git tag 1.0.1
+```
+
+Push the tag to Github
+
+```sh
+git push origin --tags
+```
+
+## Publish the release
 
 Assuming you have the repository installed and you're able to build it successfully, there are only two more steps.
 
@@ -52,4 +75,18 @@ If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories
 mvn nexus-staging:release
 ```
 
-Congrats! If you made it through this final step, then you've successfully published a release of OpenPDF!
+Congrats! If you made it through this step, then you've successfully published a release of OpenPDF!
+
+## Wrap up: update to the new working version
+
+Finally, update all the `pom.xml` files once again to use the new version (with `-SNAPSHOT`)
+
+- `pom.xml`
+- `openpdf/pom.xml`
+- `pdf-html/pom.xml`
+- `pdf-rtf/pom.xml`
+- `pdf-swing/pom.xml`
+- `pdf-toolbox/pom.xml`
+- `pdf-xml/pom.xml`
+
+**You're done!!**
