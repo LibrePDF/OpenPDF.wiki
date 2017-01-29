@@ -46,7 +46,7 @@ Assuming you have the repository installed and you're able to build it successfu
 mvn clean deploy
 ```
 
-If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories to review the staging release. If everything looks good, you can publish the release with:
+If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories to review the staging release (you will need to login with your JIRA account). If everything looks good, you can publish the release with:
 
 ```sh
 mvn nexus-staging:release
