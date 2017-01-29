@@ -9,9 +9,30 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 ## Second, create and publish your public pgp key
 
 1. install `gpg2` and make sure it is on your `PATH`
-2. If you don't already have a key, create a key with `gpg2 --gen-key`, use your email and full name, and a secure passphrase.
-3. Get the ID for your public key. `gpg2 --list-keys` will show you a list of your keys and their IDs. For example, my key ID is `3806A4CD`.
-4. Upload your public key to a keyserver. For example, `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys 3806A4CD`, where `3806A4CD` is the ID of your public key. It will take 5-30 minutes for the key to become available on the server.
+2. If you don't already have a key, create a key with:
+
+	```sh
+	gpg2 --gen-key
+	```
+
+	Use your email and full name and a secure passphrase.
+
+3. Get the ID for your public key.
+
+	```sh
+	gpg2 --list-keys
+	```
+
+	Will show you a list of your keys and their IDs. For example, my key ID is `3806A4CD`.
+
+4. Upload your public key to a keyserver. For example:
+
+	```sh
+	gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys 3806A4CD
+	```
+
+	... where `3806A4CD` is the ID of your public key. It will take 5-30 minutes for the key to become available on the server.
+
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
 
@@ -21,13 +42,13 @@ Assuming you have the repository installed and you're able to build it successfu
 
 ### First, make a staging release
 
-```
+```sh
 mvn clean deploy
 ```
 
 If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories to review the staging release. If everything looks good, you can publish the release with:
 
-```
+```sh
 mvn nexus-staging:release
 ```
 
