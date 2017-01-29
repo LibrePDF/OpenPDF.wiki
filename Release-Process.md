@@ -35,7 +35,7 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
-## Third, Update version and tag the release
+## Third, update the version and tag the release
 
 Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
 
@@ -46,6 +46,8 @@ Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
 - `pdf-swing/pom.xml`
 - `pdf-toolbox/pom.xml`
 - `pdf-xml/pom.xml`
+
+Edit `README.md` to reflect this new version change.
 
 Commit your changes, then add a tag with the new version number (obviously you should use change the version number in this example)
 
