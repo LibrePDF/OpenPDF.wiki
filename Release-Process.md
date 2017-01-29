@@ -1,6 +1,6 @@
 # How to publish a release of LibrePDF/OpenPDF to Maven Central
 
-## First, make sure you have a JIRA account with publishing permission
+## First, make sure you have a JIRA account
 
 If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa). You will use your username and password to sign files and upload them to the OSSRH Repository.
 
