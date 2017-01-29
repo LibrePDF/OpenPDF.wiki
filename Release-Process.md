@@ -14,3 +14,21 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 4. Upload your public key to a keyserver. For example, `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys 3806A4CD`, where `3806A4CD` is the ID of your public key. It will take 5-30 minutes for the key to become available on the server.
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
 
+
+## Publish the release
+
+Assuming you have the repository installed and you're able to build it successfully, the final steps are pretty straightforward.
+
+### First, make a staging release
+
+```
+mvn clean deploy
+```
+
+If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories to review the staging release. If everything looks good, you can publish the release with:
+
+```
+mvn nexus-staging:release
+```
+
+Congrats! If you made it through this final step, then you've successfully published a release of OpenPDF!
