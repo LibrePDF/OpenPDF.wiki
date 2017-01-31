@@ -49,7 +49,7 @@ Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
 
 Edit `README.md` to reflect this new version change.
 
-Commit your changes, then add a tag with the new version number (obviously you should use change the version number in this example)
+Commit your changes, then add a tag with the new version number (obviously you should change the version number in this example)
 
 ```sh
 git tag 1.0.1
@@ -81,7 +81,7 @@ Congrats! If you made it through this step, then you've successfully published a
 
 ## Wrap up: update to the new working version
 
-Finally, update all the `pom.xml` files once again to use the new version (with `-SNAPSHOT`)
+Finally, update all the `pom.xml` files once again and increment the version number (with `-SNAPSHOT`). For example, if the version is `1.0.1`, you should now update it to be `1.0.2-SNAPSHOT`.
 
 - `pom.xml`
 - `openpdf/pom.xml`
