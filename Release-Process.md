@@ -37,6 +37,8 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 
 ## Third, update the version and tag the release
 
+**Note that all version number changes should follow [Semantic Versioning 2.0.0](http://semver.org/#semantic-versioning-200)**
+
 Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
 
 - `pom.xml`
