@@ -39,22 +39,22 @@ Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https
 
 **Note that all version number changes should follow [Semantic Versioning 2.0.0](http://semver.org/#semantic-versioning-200)**
 
-Update all the `pom.xml` files to remove `-SNAPSHOT` from the version
+`<version>` represents the version that is to be released.
 
-- `pom.xml`
-- `openpdf/pom.xml`
-- `pdf-html/pom.xml`
-- `pdf-rtf/pom.xml`
-- `pdf-swing/pom.xml`
-- `pdf-toolbox/pom.xml`
-- `pdf-xml/pom.xml`
+`<next-version>` represents the placeholder version until next release.
+
+Update all the `pom.xml` files to remove `-SNAPSHOT` from the version. For example, if our current version is `1.0.0-SNAPSHOT` then `<version>` is `1.0.0`.
+
+```sh
+mvn versions:set -DnewVersion=<version>
+```
 
 Edit `README.md` to reflect this new version change.
 
-Commit your changes, then add a tag with the new version number (obviously you should change the version number in this example)
+Commit your changes, then add a tag with the new version number.
 
 ```sh
-git tag 1.0.1
+git tag <version>
 ```
 
 Push the tag to Github
@@ -83,14 +83,10 @@ Congrats! If you made it through this step, then you've successfully published a
 
 ## Wrap up: update to the new working version
 
-Finally, update all the `pom.xml` files once again and increment the version number (with `-SNAPSHOT`). For example, if the version is `1.0.1`, you should now update it to be `1.0.2-SNAPSHOT`.
+Finally, update all the `pom.xml` files once again and increment the version number (with `-SNAPSHOT`). For example, if `<version>` is `1.0.0` then `<next-version>` could be `1.0.1-SNAPSHOT`.
 
-- `pom.xml`
-- `openpdf/pom.xml`
-- `pdf-html/pom.xml`
-- `pdf-rtf/pom.xml`
-- `pdf-swing/pom.xml`
-- `pdf-toolbox/pom.xml`
-- `pdf-xml/pom.xml`
+```sh
+mvn versions:set -DnewVersion=<next-version>
+```
 
 **Commit and push these changes and you're done!!**
