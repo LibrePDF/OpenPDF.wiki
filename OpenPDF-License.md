@@ -30,3 +30,7 @@ The next version will be iText 5. The main changes will be:
 
 iText switched to a dual commercial and AGPL license on Dec 1, 2009. 
 More about the AGPL here: https://en.wikipedia.org/wiki/Affero_General_Public_License
+More about the pricing of iText here: https://itextpdf.com/commercial
+
+iText included a file called [TestResourceUtils.java](https://github.com/ken1ma/sysart-itext/commit/0ec0406d76a05553a5ec25878fe55add36fe6b15) in the iText 4_2_0 svn tag. The license of this file is unclear if it is licenced under a dual LGPL/MPL or AGPL license, as described in [issue](https://github.com/ymasory/iText-4.2.0/issues/7). Therefore this file is not included in OpenPDF released, and is not in the master branch of OpenPDF. Either way if TestResourceUtils.java had a LGPL/MPL or AGPL license, hosting the file on Github as open source source code is in compliance with both the LGPL/MPL and AGPL license.
+
