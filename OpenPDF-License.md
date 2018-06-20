@@ -1,4 +1,4 @@
-OpenPDF is dual licenced with the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.
+**OpenPDF is dual licenced with the Mozilla Public License Version 2.0 and GNU Library General Public License.**
 The OpenPDF license is found here: [License.md](https://github.com/LibrePDF/OpenPDF/blob/master/License.md).
 
 More about these licenses:
@@ -34,5 +34,5 @@ More about the pricing of iText here: https://itextpdf.com/commercial
 
 iText included a file called [TestResourceUtils.java](https://github.com/ken1ma/sysart-itext/commit/0ec0406d76a05553a5ec25878fe55add36fe6b15) in the iText 4_2_0 svn tag. The license of this file is unclear if it is licenced under a dual LGPL/MPL or AGPL license, as described in [issue](https://github.com/ymasory/iText-4.2.0/issues/7). Therefore this file is not included in OpenPDF releases, and is not in the master branch of OpenPDF. Either way if TestResourceUtils.java has a LGPL/MPL or AGPL license, hosting the file on Github as open source source code is in compliance with either of these licenses, as both LGPL/MPL and AGPL files can be shared as open source software. TestResourceUtils.java is not in use in any OpenPDF relases.
 
-OpenPDF is open source software, relased under the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.
+**OpenPDF is open source software, relased under the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.**
 
