@@ -4,7 +4,7 @@
 
 If you don't already have a Sonatype JIRA login, then [register to create a new account](https://issues.sonatype.org/secure/Signup!default.jspa). You will use your username and password to sign files and upload them to the OSSRH Repository.
 
-Currently, [@bengolder](https://github.com/bengolder) and [@andreasrosdal](https://github.com/andreasrosdal) are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
+Currently, [@tlxtellef](https://github.com/tlxtellef) and [@bengolder](https://github.com/bengolder) are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
 
 ## Second, create and publish your public pgp key
 
