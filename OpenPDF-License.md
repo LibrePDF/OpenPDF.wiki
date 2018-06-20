@@ -33,7 +33,11 @@ iText switched to a dual commercial and AGPL license on Dec 1, 2009.
 More about the AGPL here: https://en.wikipedia.org/wiki/Affero_General_Public_License
 More about the pricing of iText here: https://itextpdf.com/commercial
 
-iText included a file called [TestResourceUtils.java](https://github.com/ken1ma/sysart-itext/commit/0ec0406d76a05553a5ec25878fe55add36fe6b15) in the iText 4_2_0 svn tag. The license of this file is unclear if it is licenced under a dual LGPL/MPL or AGPL license, as described in [issue](https://github.com/ymasory/iText-4.2.0/issues/7). Therefore this file is not included in OpenPDF releases, and is not in the master branch of OpenPDF. Either way if TestResourceUtils.java has a LGPL/MPL or AGPL license, hosting the file on Github as open source source code is in compliance with either of these licenses, as both LGPL/MPL and AGPL files can be shared as open source software. TestResourceUtils.java is not in use in any OpenPDF relases.
+iText included a file called [TestResourceUtils.java](https://github.com/ken1ma/sysart-itext/commit/0ec0406d76a05553a5ec25878fe55add36fe6b15) in the iText 4_2_0 svn tag. The license of this file is unclear if it is licenced under a dual LGPL/MPL or AGPL license, as described in [issue](https://github.com/ymasory/iText-4.2.0/issues/7). Therefore this file is not included in OpenPDF releases, and is not in the master branch of OpenPDF. Either way if TestResourceUtils.java has a LGPL/MPL or AGPL license, hosting the file on Github as open source source code is in compliance with either of these licenses, as both LGPL/MPL and AGPL files can be shared as open source software in complience with the respective license. iText also included these files in the 4.2.0 branch, a branch where the software had an LGPL/MPL licence, hosted publicly on sourceforge. TestResourceUtils.java is not in use in any OpenPDF relases and not in the master branch.
+
+The iText 4.2.0 unofficial release is very similar to the iText 2.1.7, released on Mar 8, 2009, which is still available on https://github.com/itext/itextpdf/archive/2.1.7.zip as of June 2018.
+
+If you have questions about the license of OpenPDF, then please file a [Github issue](https://github.com/LibrePDF/OpenPDF/issues) and we will be happy to have a discussion about it. 
 
 **OpenPDF is open source software, relased under the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.**
 
