@@ -27,3 +27,6 @@ The next version will be iText 5. The main changes will be:
 - the old tutorial example will be replaced with new book examples.
 
 ![](https://i.imgur.com/OnKx4Ld.png)
+
+iText switched to a dual commercial and AGPL license on Dec 1, 2009. 
+More about the AGPL here: https://en.wikipedia.org/wiki/Affero_General_Public_License
