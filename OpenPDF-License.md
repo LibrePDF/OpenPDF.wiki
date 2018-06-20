@@ -29,7 +29,7 @@ The next version will be iText 5. The main changes will be:
 
 ![](https://i.imgur.com/OnKx4Ld.png)
 
-iText switched to a dual commercial and AGPL license on Dec 1, 2009. 
+iText switched to a dual commercial and AGPL license on Dec 1, 2009 when iText version 5 was released. 
 More about the AGPL here: https://en.wikipedia.org/wiki/Affero_General_Public_License
 More about the pricing of iText here: https://itextpdf.com/commercial
 
