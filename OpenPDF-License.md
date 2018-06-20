@@ -1,0 +1,24 @@
+OpenPDF is dual licenced with the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.
+The license is found here:
+https://github.com/LibrePDF/OpenPDF/blob/master/License.md
+
+More about these licenses:
+https://www.gnu.org/licenses/lgpl-3.0.en.html
+https://www.mozilla.org/en-US/MPL/2.0/
+
+OpenPDF was forked from iText. The fork was created on [github.com/ymasory](https://github.com/ymasory/iText-4.2.0), based on iText svn tag 4_2_0 which was hosted publicly on sourceforge at https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0. That svn tag contained both a LGPL and MPL license file, where the LGPL file was hosted on sourceforge at: https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0/www/lowagie/lgpl.txt - the same file is hosted on github as: https://github.com/ymasory/iText-4.2.0/blob/master/www/lowagie/lgpl.txt
+
+The iText 4_2_0 svn tag contained the following commit log message:
+
+Unofficial release.
+This is the final version of iText available as an MPL/LGPL library. This release is not jarred, nor officially released on the iText web site.
+If you need it, you'll have to compile your own jar files.
+
+The next version will be iText 5. The main changes will be:
+- The license will be AGPL.
+- package names will change from com.lowagie to com.itextpdf.
+- jars will be compiled with JDK 5.
+- iText will be PDF only.
+- the old tutorial example will be replaced with new book examples.
+
+![](https://i.imgur.com/OnKx4Ld.png)
