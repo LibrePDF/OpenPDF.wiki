@@ -37,6 +37,11 @@ iText included a file called [TestResourceUtils.java](https://github.com/ken1ma/
 
 The iText 4.2.0 unofficial release is very similar to the iText 2.1.7, released on Mar 8, 2009, which is still available on https://github.com/itext/itextpdf/archive/2.1.7.zip as of June 2018.
 
+More information about the LGPL and MPL license of iText [here](https://web.archive.org/web/20080510234321/http://itext.ugent.be:80/library/question.php?id=13): 
+"iText was originally published by me (Bruno Lowagie) as LGPL (very different from GPL! Especially less viral). because of some quirky details in the LGPL, people developing commercial products using iText asked me to move to a less strict license. That's why I made iText multiple licensed. iText can be used under MPL too. As a matter of fact, new iText users are recommended to use the MPL. The LGPL is only kept for backwards compatibility.
+I published iText as a Free / Open Source Software Library because I want to encourage people to use iText in their project, even if it concerns closed source or propriety software."
+
+
 If you have questions about the license of OpenPDF, then please file a [Github issue](https://github.com/LibrePDF/OpenPDF/issues) and we will be happy to have a discussion about it. 
 
 **OpenPDF is open source software, relased under the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.**
