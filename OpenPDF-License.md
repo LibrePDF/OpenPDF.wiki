@@ -1,12 +1,11 @@
 OpenPDF is dual licenced with the Mozilla Public License Version 2.0 and GNU LIBRARY GENERAL PUBLIC LICENSE.
-The license is found here:
-https://github.com/LibrePDF/OpenPDF/blob/master/License.md
+The OpenPDF license is found here: [License.md](https://github.com/LibrePDF/OpenPDF/blob/master/License.md).
 
 More about these licenses:
 https://www.gnu.org/licenses/lgpl-3.0.en.html
 https://www.mozilla.org/en-US/MPL/2.0/
 
-OpenPDF was forked from iText. The fork was created on [github.com/ymasory](https://github.com/ymasory/iText-4.2.0), based on iText svn tag 4_2_0 which was hosted publicly on sourceforge at https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0. That svn tag contained both a LGPL and MPL license file, where the LGPL file was hosted on sourceforge at: https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0/www/lowagie/lgpl.txt - the same file is hosted on github as: https://github.com/ymasory/iText-4.2.0/blob/master/www/lowagie/lgpl.txt
+OpenPDF was forked from iText. The fork was created by ymarsory on [github.com/ymasory](https://github.com/ymasory/iText-4.2.0) on 31 Aug 2010, based on iText svn tag 4_2_0 which was hosted publicly on sourceforge at https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0. That svn tag contained both a LGPL and MPL license file, where the LGPL file was hosted on sourceforge at: https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0/www/lowagie/lgpl.txt - the same file is hosted on github as: https://github.com/ymasory/iText-4.2.0/blob/master/www/lowagie/lgpl.txt and https://github.com/ymasory/iText-4.2.0/blob/master/src/core/com/lowagie/text/lgpl.txt
 
 The iText 4_2_0 svn tag contained the following commit log message:
 
