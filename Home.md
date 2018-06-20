@@ -1,3 +1,6 @@
 Welcome to the OpenPDF wiki!
 
-OpenPDF is a Java library for creating and editing PDF files with a LGPL and MPL open source license. OpenPDF is based on a fork of iText 4. We welcome contributions from other developers. Please feel free to submit pull-requests and bugreports to this GitHub repository.
+OpenPDF is a Java library for creating and editing PDF files with a LGPL and MPL open source license. OpenPDF is based on a fork of iText 4. More about the OpenPDF license [here](https://github.com/LibrePDF/OpenPDF/wiki/OpenPDF---Open-Source-License).
+
+
+We welcome contributions from other developers. Please feel free to submit pull-requests and bugreports to this GitHub repository.
