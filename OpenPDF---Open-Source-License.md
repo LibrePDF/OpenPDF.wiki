@@ -16,7 +16,7 @@ That 4_2_0 svn tag contained both a LGPL and MPL license file, where the LGPL fi
 
 The Java source code also contained MPL and LGPL headers, for example: https://github.com/ymasory/iText-4.2.0/blob/master/src/core/com/lowagie/text/pdf/PdfArray.java
 
-The iText 4_2_0 svn tag contained the following commit log message:
+The iText 4_2_0 svn tag was listed on the public Sourceforge repository and the list of svn tags can be [viewed here on archive.org](http://web.archive.org/web/20150923080043/http://sourceforge.net/p/itext/code/HEAD/tree/tags/). The iText 4_2_0 svn tag contained the following commit log message:
 
 Unofficial release.
 This is the final version of iText available as an MPL/LGPL library. This release is not jarred, nor officially released on the iText web site.
