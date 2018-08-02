@@ -12,6 +12,9 @@ OpenPDF is open source software. More about that on [Wikipedia](https://en.wikip
 
 OpenPDF was forked from iText, which is open source software originally released with a LGPL and MPL license. In 2009 iText changed from MPL/LGPL to AGPL license. The fork was created by ymarsory on [github.com/ymasory](https://github.com/ymasory/iText-4.2.0) on 31 Aug 2010, based on iText svn tag 4_2_0 which was hosted publicly on sourceforge at https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0. The tag was created with the commit message "This is the final version of iText available as an MPL/LGPL library." and the version 4_2_0, indicating the intention to release this as the final version of iText with a MPL/LGPL library.
 
+Some files in OpenPDF have other open source licenses. We strive towards having OpenPDF consist of files which are purely LGPL and MPL licenses. This is something we are adressing in this bug:
+https://github.com/LibrePDF/OpenPDF/issues/89
+
 That 4_2_0 svn tag contained both a LGPL and MPL license file, where the LGPL file was hosted on sourceforge at: https://sourceforge.net/p/itext/code/HEAD/tree/tags/iText_4_2_0/www/lowagie/lgpl.txt - the same file is hosted on github as: https://github.com/ymasory/iText-4.2.0/blob/master/www/lowagie/lgpl.txt and https://github.com/ymasory/iText-4.2.0/blob/master/src/core/com/lowagie/text/lgpl.txt
 
 The Java source code also contained MPL and LGPL headers, for example: https://github.com/ymasory/iText-4.2.0/blob/master/src/core/com/lowagie/text/pdf/PdfArray.java
