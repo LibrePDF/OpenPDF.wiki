@@ -8,7 +8,8 @@ Meanwhile, see this: [Tutorial on itextdocs.lowagie.com](http://web.archive.org/
 ## Hello world
 Hello world with OpenPDF: [HelloWorld.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/general/HelloWorld.java)
 
-`public class HelloWorld {
+`
+public class HelloWorld {
 
     /**
      * Generates a PDF file with the text 'Hello World'
