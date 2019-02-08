@@ -10,11 +10,8 @@ Hello world with OpenPDF: [HelloWorld.java](https://github.com/LibrePDF/OpenPDF/
 
 ```java
 public class HelloWorld {
-
     /**
      * Generates a PDF file with the text 'Hello World'
-     * 
-     * @param args no arguments needed here
      */
     public static void main(String[] args) {
 
