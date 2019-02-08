@@ -8,10 +8,7 @@ Images example with OpenPDF: [Images.java](https://github.com/LibrePDF/OpenPDF/b
  * General Images example.
  */
 public class Images {
-    
-    /**
-     * General Images example
-     */
+
     public static void main(String[] args) {
         
         System.out.println("Images");
