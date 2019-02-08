@@ -11,9 +11,6 @@ public class Paragraphs {
 
     /**
      * Demonstrates some Paragraph functionality.
-     * 
-     * @param args
-     *            no arguments needed here
      */
     public static void main(String[] args) {
 
