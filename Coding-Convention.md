@@ -1,9 +1,7 @@
-# Code Convention Status
+# Code Conventions
 
 * The Java code in OpenPDF should be indented with 4 spaces.
 
-
-After we have a a decision we could write a settings file for Eclipse. (IntelliJ can import these settings). 
 
 ## Suggestions
 Write down your suggestion in it's own section. If you agree with one of the conventions, put some "+1" in the existing section.
