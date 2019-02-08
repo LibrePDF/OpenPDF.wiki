@@ -1,6 +1,5 @@
 [OpenPDF Tutorial](Tutorial)
 
-## Images
 Images example with OpenPDF: [Images.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/images/Images.java)
 
 ```java
