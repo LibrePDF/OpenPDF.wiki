@@ -6,8 +6,6 @@ Paragraphs example with OpenPDF: [Paragraphs.java](https://github.com/LibrePDF/O
 ```java
 /**
  * Demonstrates some Paragraph functionality.
- * 
- * @author blowagie
  */
 
 public class Paragraphs {
