@@ -5,4 +5,4 @@ Please help to make this tutorial better! See this issue: [#152](https://github.
 ## 2. [Images](Images)
 ## 3. [Paragraphs](Paragraphs)
 
-## [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
+## 4. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
