@@ -1,9 +1,8 @@
 ## Introduction
 Please help to make this tutorial better! See this issue: [#152](https://github.com/LibrePDF/OpenPDF/issues/152). 
 
-Meanwhile, see this old: [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
-
-
 ## 1. [Hello World](Hello-World)
 ## 2. [Images](Images)
 ## 3. [Paragraphs](Paragraphs)
+
+There is also this: [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
