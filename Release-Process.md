@@ -89,4 +89,6 @@ Finally, update all the `pom.xml` files once again and increment the version num
 mvn versions:set -DnewVersion=<next-version>
 ```
 
+Then update Credits in Readme.md.
+
 **Commit and push these changes and you're done!!**
