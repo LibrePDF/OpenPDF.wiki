@@ -39,25 +39,24 @@ old way RandomAccessFileOrArray + TiffImage
 
 new way
 ```java
-     try (ImageInputStream iis = ImageIO.createImageInputStream(file)) {
-            ImageReader reader = getTiffImageReader();
-            reader.setInput(iis);
-            int pages = reader.getNumImages(true);
-            for (int imageIndex = 0; imageIndex < pages; imageIndex++) {
-                BufferedImage bufferedImage = reader.read(imageIndex);
-                Image image = Image.getInstance(bufferedImage, null, false);
-                document.add(image);
-            }
-    	}
+    try (ImageInputStream iis = ImageIO.createImageInputStream(file)) {
+        ImageReader reader = getTiffImageReader();
+        reader.setInput(iis);
+        int pages = reader.getNumImages(true);
+        for (int imageIndex = 0; imageIndex < pages; imageIndex++) {
+            BufferedImage bufferedImage = reader.read(imageIndex);
+            Image image = Image.getInstance(bufferedImage, null, false);
+            document.add(image);
+        }
+    }
 
-      private static ImageReader getTiffImageReader() {
-		Iterator<ImageReader> imageReaders = ImageIO.getImageReadersByFormatName("TIFF");
-		if (!imageReaders.hasNext()) {
-			throw new UnsupportedOperationException("No TIFF Reader found!");
-		}
-		return imageReaders.next();
-	}
-
+    private static ImageReader getTiffImageReader() {
+        Iterator<ImageReader> imageReaders = ImageIO.getImageReadersByFormatName("TIFF");
+        if (!imageReaders.hasNext()) {
+            throw new UnsupportedOperationException("No TIFF Reader found!");
+        }
+        return imageReaders.next();
+    }
 ```
 
 
