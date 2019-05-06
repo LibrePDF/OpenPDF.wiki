@@ -22,7 +22,7 @@ Image tif = Image.getInstance("iText.tif");
 
 but if you need to read a multipage TIFF
 
-old way RandomAccessFileOrArray + TiffImage
+iText 2 RandomAccessFileOrArray + TiffImage
 
 ```java
         RandomAccessFileOrArray randomAccess = 
@@ -37,7 +37,7 @@ old way RandomAccessFileOrArray + TiffImage
         }
 ```
 
-new way
+OpenPDF
 ```java
     try (ImageInputStream iis = ImageIO.createImageInputStream(file)) {
         ImageReader reader = getTiffImageReader();
@@ -57,6 +57,37 @@ new way
         }
         return imageReaders.next();
     }
+```
+
+### Metadata manipulation
+
+iText 2
+
+```java
+    PdfReader reader = new PdfReader(origin);			
+    PdfStamper stamper = new PdfStamper(reader, out);
+    reader.getCatalog().remove(PdfName.METADATA);
+    HashMap<String, String> info = reader.getInfo();
+    info.put("Title", "new title");
+    // ....
+    stamper.setMoreInfo(info);
+```
+
+OpenPDF & iText compatible
+```java
+    PdfReader reader = new PdfReader(origin);			
+    PdfStamper stamper = new PdfStamper(reader, out);
+    reader.getCatalog().remove(PdfName.METADATA);
+
+    // This function now return Map
+    Map<String, String> info = reader.getInfo();
+    info.put("Title", "new title");
+    // ....
+
+    // And now we need a cast 
+    // (setMoreInfo is deprecated in OpenPdf but the alternative doesn't exists in itext)
+    
+    stamper.setMoreInfo((HashMap)info);
 ```
 
 
