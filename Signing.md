@@ -1,6 +1,6 @@
 [OpenPDF Tutorial](Tutorial)
 
-## Signing PDFs example
+### Signing PDFs examples
 
 [PdfSignatureAppearanceTest.java](https://github.com/LibrePDF/OpenPDF/blob/master/openpdf/src/test/java/com/lowagie/text/pdf/PdfSignatureAppearanceTest.java)
 
