@@ -4,5 +4,6 @@ Please help to make this tutorial better! See this issue: [#152](https://github.
 ## 1. [Hello World](Hello-World)
 ## 2. [Images](Images)
 ## 3. [Paragraphs](Paragraphs)
+## 4. [Signing PDF files](Signing)
 
-## 4. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
+## 5. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
