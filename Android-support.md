@@ -1,6 +1,4 @@
-## Android support
-
-In order to use OpenPDF library on Android, please import the [android-awt](https://github.com/andob/android-awt) library alongside OpenPDF. This libray provides ``java.awt.*`` and ``javax.imageio.*`` classes, since OpenPDF relies on AWT and Android SDK lacks these packages.
+In order to use OpenPDF library on Android, please import the [android-awt](https://github.com/andob/android-awt) library alongside OpenPDF. This libray provides ``java.awt.*`` and ``javax.imageio.*`` packages and classes, since OpenPDF relies on AWT and Android SDK lacks these packages.
 
 Gradle:
 
