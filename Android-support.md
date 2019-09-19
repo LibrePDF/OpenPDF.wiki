@@ -35,7 +35,7 @@ Maven:
     <dependency>
         <groupId>com.github.librepdf</groupId>
         <artifactId>openpdf</artifactId>
-        <version>1.3.8</version>
+        <version>1.3.11</version>
     </dependency>
 ```
 
