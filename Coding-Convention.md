@@ -2,17 +2,12 @@
 
 * The Java code in OpenPDF should be indented with 4 spaces.
 
+So from now on, please use our Style Guide for Java code. This is a very short modification of the Google Guide for Java code: https://google.github.io/styleguide/javaguide.html
 
-## Suggestions
-Write down your suggestion in it's own section. If you agree with one of the conventions, put some "+1" in the existing section.
+The differences are only:
+Indentation by 4 spaces, Continuation by 8 spaces. This way there should be not much reformatting in the project.
 
-### asturio
-I would recommend using this Code Convention from Sun:
-
-http://www.oracle.com/technetwork/java/codeconventions-150003.pdf
-
-This convention is well covered from the default settings in IntelliJ and Eclipse.
-
-The only exception for the conventions would be line length. I recommend 120 characters per line.
-
-File Encoding: UTF-8 (ASCII is a subset of it, so there should be no Problem with existing code)
+For IntelliJ:
+https://github.com/LibrePDF/OpenPDF/blob/master/intellij-java-openpdf-style.xml
+For Eclipse:
+Help wanted
