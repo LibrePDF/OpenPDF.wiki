@@ -1,6 +1,7 @@
 TrueTypeFont fonts are used to write content in languages having multi-byte characters like Hindi. Content needs to be processed while being written to PDF with typographic rules like ghyph substitution according to TrueTypeFonts. OpenPDF can leverage [Apache FOP](https://xmlgraphics.apache.org/fop/1.1/releaseNotes_1.1.html#Changes-to-the-Font-Subsystem) for processing typographic rules.
 
-### Enabling typographic rule processing
+
+#### Enabling typographic rule processing
 Add below dependencies along with OpenPDF for enabling typographic rule processing:
 ```xml
            <dependency>
@@ -16,7 +17,7 @@ Add below dependencies along with OpenPDF for enabling typographic rule processi
 
 ```
 
-### Example:
+#### Example:
 
 ```java
     import com.lowagie.text.*;
