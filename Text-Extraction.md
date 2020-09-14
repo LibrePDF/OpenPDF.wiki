@@ -5,7 +5,7 @@ See this:  https://github.com/LibrePDF/OpenPDF/blob/33ab15d12eaaa1d1e3c1aa465235
 
 ```java
 /**
- * General Images example.
+ * Text extraction example.
  */
 public class TextExtraction{
 
