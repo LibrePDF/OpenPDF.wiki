@@ -7,7 +7,7 @@ See this:  https://github.com/LibrePDF/OpenPDF/blob/33ab15d12eaaa1d1e3c1aa465235
 /**
  * General Images example.
  */
-public class Images {
+public class TextExtraction{
 
  // TODO: Create example
    
