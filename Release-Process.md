@@ -91,4 +91,6 @@ mvn versions:set -DnewVersion=<next-version>
 
 Then update Credits in Readme.md.
 
+Publish the new release in github: https://github.com/LibrePDF/OpenPDF/releases
+
 **Commit and push these changes and you're done!!**
