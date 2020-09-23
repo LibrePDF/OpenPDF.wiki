@@ -1,12 +1,10 @@
-**OpenPDF is dual licensed with the Mozilla Public License Version 2.0 and GNU Library General Public License.**
+**OpenPDF is dual licensed with the Mozilla Public License Version 2.0 and GNU Library General Public License 2.1.**
 
 The OpenPDF license is found here: [License.md](https://github.com/LibrePDF/OpenPDF/blob/master/License.md).
 
-![](https://www.gnu.org/graphics/lgplv3-147x51.png)
-
 More about these licenses:
-https://www.gnu.org/licenses/lgpl-3.0.en.html
-https://www.mozilla.org/en-US/MPL/2.0/
+* https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+* https://www.mozilla.org/en-US/MPL/2.0/
 
 OpenPDF is open source software. More about that on [Wikipedia](https://en.wikipedia.org/wiki/Open-source_software): "Open-source software (OSS) is a type of computer software whose source code is released under a license in which the copyright holder grants users the rights to study, change, and distribute the software to anyone and for any purpose.[1] Open-source software may be developed in a collaborative public manner. According to scientists who studied it, open-source software is a prominent example of open collaboration.[2] The term is often written without a hyphen as "open source software"."
 
