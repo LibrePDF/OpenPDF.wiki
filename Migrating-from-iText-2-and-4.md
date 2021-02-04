@@ -89,6 +89,8 @@ OpenPDF & iText compatible
     
     stamper.setMoreInfo((HashMap)info);
 ```
+### Base64 removed
+OpenPDF has no self implementation of Base64 anymore, and `com.lowagie.text.pdf.codec.Base64` was removed. Please use java.util.Base64 instead.
 
 
 
