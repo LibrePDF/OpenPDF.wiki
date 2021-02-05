@@ -17,7 +17,7 @@ In order to use OpenPDF library on Android, please import the [android-awt](http
 
 This works only with some versions of android. Since version FIXME of android it won't work anymore.
 
-Gradle:
+### Gradle
 
 ```gradle
 repositories {
@@ -27,20 +27,20 @@ repositories {
 
 ```gradle
 dependencies {
-	implementation 'com.github.librepdf:openpdf:1.3.8'
-	implementation 'com.github.andob:android-awt:1.0.0'
+    implementation 'com.github.librepdf:openpdf:1.3.8'
+    implementation 'com.github.andob:android-awt:1.0.0'
 }
 ```
 
-Maven:
+### Maven
 
 ```xml
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
 ```
 
 ```xml
