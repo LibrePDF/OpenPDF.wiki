@@ -15,7 +15,7 @@ One of such libraries is [android-awt](https://github.com/andob/android-awt).
 
 In order to use OpenPDF library on Android, please import the [android-awt](https://github.com/andob/android-awt) library alongside OpenPDF. This libray provides ``java.awt.*`` and ``javax.imageio.*`` packages and classes.
 
-This works only with some versions of android. Since Android API level 27 'Harmony' was deprecated and `android-awt` may not work anymore.
+**Note:** This works only with some versions of android. Since Android API level 27 'Harmony' was deprecated and `android-awt` may not work anymore.
 
 ### Gradle
 
