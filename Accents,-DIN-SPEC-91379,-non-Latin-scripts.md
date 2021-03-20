@@ -1,7 +1,7 @@
 ## Correct positioning of accents
-To process text containing letters composed of multiple unicode glyphs e.g. letters with accents,
+To process text containing letters composed of multiple Unicode glyphs e.g. letters with accents,
 it is necessary to compute the correct positioning of the glyphs and code this positions into the resulting
-pdf file.
+PDF file.
 
 OpenPDF can process such texts starting with release 1.3.24.
 
@@ -9,9 +9,9 @@ Internally OpenPDF uses Java2D builtin routines for glyph layout, reordering and
 For Java 9 and newer these routines rely on the HarfBuzz shaping library.
 
 ## DIN SPEC 91379
-We tested this approach with letters conforming to "DIN SPEC 91379: Characters in   Unicode for the 
-electronic processing of names and data exchange in  Europe" which describes a subset of unicode consisting mainly of
-latin letters and diacritic signs. This standard will be mandatory for German administration from Nov. 2024.
+We tested this approach with letters conforming to "DIN SPEC 91379: Characters in Unicode for the 
+electronic processing of names and data exchange in  Europe" which describes a subset of Unicode consisting mainly of
+Latin letters and diacritic signs. This standard will be mandatory for the data exchange of the German administration with citizens and businesses from Nov. 2024.
 
 ## Non-Latin scripts
 The processing of text in other languages and scripts using this approach should be possible, you are invited
