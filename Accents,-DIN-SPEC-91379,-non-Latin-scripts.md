@@ -30,8 +30,8 @@ Optionally it is possible to provide a different text direction.
 ```
 
 
-### 2. Step: Provide a truetype/opentype font
-Provide a truetype/opentype font containing the necessary characters and positioning information, e.g.
+### 2. Step: Provide a TrueType/OpenType font
+Provide a TrueType/OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
 ```
     String fontFileName = "com/lowagie/examples/fonts/NotoSans-Regular.ttf";
