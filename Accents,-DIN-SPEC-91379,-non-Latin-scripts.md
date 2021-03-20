@@ -51,6 +51,6 @@ Process the document or form as usual.
 1. [String.Latin+ 1.2 (extended and commented version of DIN SPEC 91379 in German)](https://www.xoev.de/downloads-2316#StringLatin)
 2. [DIN SPEC 91379: Characters in   Unicode for the electronic processing of names and data exchange in  Europe (free download after registration)](https://www.din.de/de/wdc-beuth:din21:301228458)
 3. [Decision of IT Planungsrat 2019/53 (in German)](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2019/Sitzung_30.html?pos=15)
-4.  Noto fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/googlefonts/noto-fonts/tree/master/hinted/ttf)
+4.  Noto fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/googlefonts/noto-fonts/tree/main/hinted/ttf)
 5. [HarfBuzz text shaping library](https://harfbuzz.github.io/)
 
