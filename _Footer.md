@@ -1,1 +1,1 @@
-# Footer
+# OpenPDF, your LGPL drop-in replacement for iText
