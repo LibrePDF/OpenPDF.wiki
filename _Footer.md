@@ -1,1 +1,1 @@
-# OpenPDF, your LGPL drop-in replacement for iText
+OpenPDF is a Java library for creating and editing PDF files with a LGPL and MPL open source license.
