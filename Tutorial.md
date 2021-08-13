@@ -4,7 +4,7 @@
 ## 3. [Paragraphs](Paragraphs)
 ## 4. [Signing PDF files](Signing)
 ## 5. [Text Extraction](Text-Extraction)
-## 6. [Correct positioning of accents, DIN SPEC 91379, non-Latin scripts](Accents,-DIN-SPEC-91379,-non-Latin-scripts)
+## 6. [Correct positioning of accents, DIN 91379, non-Latin scripts](Accents,-DIN-SPEC-91379,-non-Latin-scripts)
 
 
 ## 6. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
