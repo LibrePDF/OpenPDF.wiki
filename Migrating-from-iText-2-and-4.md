@@ -1,12 +1,14 @@
 # Migrating from iText 2.1.7 and iText 4.2.0
-## Compatibilty
-One goal of LibrePDF is to mantain compatibility with iText, to be a drop-in replacement of iText.
+
+## Compatibility
+
+One goal of LibrePDF is to maintain compatibility with iText, to be a drop-in replacement of iText.
 
 But compatibility is not always possible, so we collect all changes you need to do in your code:
 
 ## Changes needed in your code
 ### TiffImage
-You must depends on twelvemokeys
+You must depends on twelvemonkeys 
 ```xml
         <dependency>
             <groupId>com.twelvemonkeys.imageio</groupId>
