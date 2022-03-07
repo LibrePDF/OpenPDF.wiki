@@ -1,4 +1,5 @@
-OpenPDF is a secure, free Java library for creating and editing PDF files with a LGPL and MPL open source license. OpenPDF is based on a fork of iText. 
+OpenPDF is a secure, free Java library for creating and editing PDF files with a LGPL and MPL open source license. 
+OpenPDF is based on a fork of iText. 
 
 iText has 5 known security vulnerabilities, which are listed [CVE details here](https://www.cvedetails.com/vulnerability-list/vendor_id-17242/Itextpdf.html).
 
