@@ -32,7 +32,7 @@ Optionally it is possible to provide a different text direction for the whole te
 
 
 ### 2. Step: Provide a TrueType/OpenType font
-Provide a TrueType/OpenType font containing the necessary characters and positioning information, e.g.
+Provide an OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
 ```
     String fontFileName = "com/lowagie/examples/fonts/NotoSans-Regular.ttf";
