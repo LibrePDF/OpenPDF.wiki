@@ -23,7 +23,9 @@ import com.lowagie.text.pdf.LayoutProcessor;
 ...
     LayoutProcessor.enable();
 ```
-Optionally it is possible to provide a different text direction.
+Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
+
+Optionally it is possible to provide a different text direction for the whole text
 ```
     LayoutProcessor.enable(java.awt.Font.LAYOUT_RIGHT_TO_LEFT);
 ```
