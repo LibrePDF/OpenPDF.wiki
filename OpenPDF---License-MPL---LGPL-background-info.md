@@ -1,6 +1,6 @@
 **OpenPDF is dual licensed with the Mozilla Public License Version 2.0 and GNU Library General Public License 2.1.**
 
-The OpenPDF license is found here: [License.md](https://github.com/LibrePDF/OpenPDF/blob/master/License.md).
+The OpenPDF license is found here: [License.md](https://github.com/LibrePDF/OpenPDF/blob/master/LICENSE.md).
 
 More about these licenses:
 * https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
