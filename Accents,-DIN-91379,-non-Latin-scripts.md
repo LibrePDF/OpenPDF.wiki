@@ -54,7 +54,7 @@ Process the document or form as usual.
 3. [String.Latin+ 1.2](https://www.xoev.de/downloads-2316#StringLatin) (extended and commented version of DIN SPEC 91379 in German, free download)
 4. [DIN SPEC 91379: Characters in   Unicode for the electronic processing of names and data exchange in  Europe ](https://www.din.de/de/wdc-beuth:din21:301228458) (free download after registration)
 5. [DIN 91379:2022-08: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM](https://www.beuth.de/de/norm/din-91379/353496133) (access chargeable)
-6. [Decision of IT Planungsrat 2019/53](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2019/Sitzung_30.html?pos=15) (in German)
+6. [Decision of IT Planungsrat 2022/51](https://www.it-planungsrat.de/beschluss/beschluss-2022-51) (in German)
 7. Noto fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/googlefonts/noto-fonts/tree/main/hinted/ttf)
 8. [HarfBuzz text shaping library](https://harfbuzz.github.io/)
 
