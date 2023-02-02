@@ -7,6 +7,6 @@
 ## 6. [Correct positioning of accents, DIN 91379, non-Latin scripts](Accents,-DIN-91379,-non-Latin-scripts)
 
 
-## 6. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
+## 7. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
 
 (Please help to make this tutorial better! See this issue: [#152](https://github.com/LibrePDF/OpenPDF/issues/152).)
