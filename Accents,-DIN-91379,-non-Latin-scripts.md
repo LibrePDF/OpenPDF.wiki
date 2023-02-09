@@ -55,6 +55,6 @@ Process the document or form as usual.
 4. [DIN SPEC 91379: Characters in   Unicode for the electronic processing of names and data exchange in  Europe ](https://www.din.de/de/wdc-beuth:din21:301228458) (free download after registration)
 5. [DIN 91379:2022-08: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM](https://www.beuth.de/de/norm/din-91379/353496133) (access chargeable)
 6. [Decision of IT Planungsrat 2022/51](https://www.it-planungsrat.de/beschluss/beschluss-2022-51) (in German)
-7. Noto fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/notofonts/latin-greek-cyrillic)
+7. Noto Latin, Greek, Cyrillic fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/notofonts/latin-greek-cyrillic)
 8. [HarfBuzz text shaping library](https://harfbuzz.github.io/)
 
