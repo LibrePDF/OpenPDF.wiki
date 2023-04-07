@@ -49,12 +49,13 @@ Process the document or form as usual.
 [GlyphLayoutFormDinSpec91379.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutFormDinSpec91379.java)
 
 ## References
-1. [DIN 91379 (Wikipedia)](https://en.wikipedia.org/wiki/DIN_91379)
-2. [DIN 91379 Characters and Sequences (GitHub)](https://github.com/String-Latin/DIN-91379-Characters-and-Sequences)
-3. [String.Latin+ 1.2](https://www.xoev.de/downloads-2316#StringLatin) (extended and commented version of DIN SPEC 91379 in German, free download)
-4. [DIN SPEC 91379: Characters in   Unicode for the electronic processing of names and data exchange in  Europe ](https://www.din.de/de/wdc-beuth:din21:301228458) (free download after registration)
-5. [DIN 91379:2022-08: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM](https://www.beuth.de/de/norm/din-91379/353496133) (access chargeable)
-6. [Decision of IT Planungsrat 2022/51](https://www.it-planungsrat.de/beschluss/beschluss-2022-51) (in German)
-7. Noto Latin, Greek, Cyrillic fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/notofonts/latin-greek-cyrillic)
-8. [HarfBuzz text shaping library](https://harfbuzz.github.io/)
+1. [DIN 91379 (English Wikipedia)](https://en.wikipedia.org/wiki/DIN_91379)
+2. [DIN 91379 (German Wikipedia)](https://de.wikipedia.org/wiki/DIN_91379)
+3. [DIN 91379 Characters and Sequences (GitHub)](https://github.com/String-Latin/DIN-91379-Characters-and-Sequences)
+4. [String.Latin+ 1.2](https://www.xoev.de/downloads-2316#StringLatin) (extended and commented version of DIN SPEC 91379 in German, free download)
+5. [DIN SPEC 91379: Characters in   Unicode for the electronic processing of names and data exchange in  Europe ](https://www.din.de/de/wdc-beuth:din21:301228458) (free download after registration)
+6. [DIN 91379:2022-08: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM](https://www.beuth.de/de/norm/din-91379/353496133) (access chargeable)
+7. [Decision of IT Planungsrat 2022/51](https://www.it-planungsrat.de/beschluss/beschluss-2022-51) (in German)
+8. Noto Latin, Greek, Cyrillic fonts, see [Google](https://www.google.com/get/noto/), [GitHub](https://github.com/notofonts/latin-greek-cyrillic)
+9. [HarfBuzz text shaping library](https://harfbuzz.github.io/)
 
