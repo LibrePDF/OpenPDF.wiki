@@ -2,11 +2,12 @@
 ## 1. [Hello World](Hello-World)
 ## 2. [Images](Images)
 ## 3. [Paragraphs](Paragraphs)
-## 4. [Signing PDF files](Signing)
-## 5. [Text Extraction](Text-Extraction)
-## 6. [Correct positioning of accents, DIN 91379, non-Latin scripts](Accents,-DIN-91379,-non-Latin-scripts)
+## 4. [Header and Footer](Header-and-Footer-using-PdfPageEventHelper)
+## 5. [Signing PDF files](Signing)
+## 6. [Text Extraction](Text-Extraction)
+## 7. [Correct positioning of accents, DIN 91379, non-Latin scripts](Accents,-DIN-91379,-non-Latin-scripts)
 
 
-## 7. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
+## 8. [Tutorial on itextdocs.lowagie.com](http://web.archive.org/web/20090703162811/http://itextdocs.lowagie.com/tutorial/)
 
 (Please help to make this tutorial better! See this issue: [#152](https://github.com/LibrePDF/OpenPDF/issues/152).)
