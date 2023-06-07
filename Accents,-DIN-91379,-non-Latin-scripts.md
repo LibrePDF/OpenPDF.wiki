@@ -44,9 +44,9 @@ Process the document or form as usual.
 
 ## Examples
 ### Producing a document
-[GlyphLayoutDocumentDinSpec91379.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentDinSpec91379.java)
+[GlyphLayoutDocumentDinSpec91379.java](https://raw.githubusercontent.com/LibrePDF/OpenPDF/693c63408d251eb9813ff11e3e13cd49b954fe47/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentDinSpec91379.java)
 ### Processing a form
-[GlyphLayoutFormDinSpec91379.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutFormDinSpec91379.java)
+[GlyphLayoutFormDinSpec91379.java](https://raw.githubusercontent.com/LibrePDF/OpenPDF/693c63408d251eb9813ff11e3e13cd49b954fe47/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutFormDinSpec91379.java)
 
 ## References
 1. [DIN 91379 (English Wikipedia)](https://en.wikipedia.org/wiki/DIN_91379)
