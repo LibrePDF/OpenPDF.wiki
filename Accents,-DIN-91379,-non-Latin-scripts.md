@@ -51,12 +51,18 @@ Process the document or form as usual.
 ## Examples
 ### Producing a document
 [GlyphLayoutDocumentDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentDin91379.java)
-### Producing a document with bidirectional text
-[GlyphLayoutDocumentBidi.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidi.java)
-### Specify direction per font
-[GlyphLayoutDocumentBidiPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidiPerFont.java)
+
 ### Processing a form
 [GlyphLayoutFormDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutFormDin91379.java)
+
+### Producing a document with bidirectional text
+[GlyphLayoutDocumentBidi.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidi.java)
+
+### Specify direction per font
+[GlyphLayoutDocumentBidiPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidiPerFont.java)
+
+### Specify kerning and ligatures per font
+[GlyphLayoutDocumentKernLigaPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentKernLigaPerFont.java)
 
 ## References
 1. [DIN 91379 (English Wikipedia)](https://en.wikipedia.org/wiki/DIN_91379)
