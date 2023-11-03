@@ -30,7 +30,6 @@ Optionally it is possible to provide a different text direction for the whole te
     LayoutProcessor.enableKernLiga(java.awt.Font.LAYOUT_RIGHT_TO_LEFT);
 ```
 
-
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
@@ -39,6 +38,13 @@ a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
     FontFactory.register(fontFileName, "sans");
     Font font = FontFactory.getFont("sans", BaseFont.IDENTITY_H, fontSize);
 ```
+Optionally you can specify the text direction per font.
+```
+    Font notoSansArabic = getFont(fontDir+"noto/NotoSansArabic-Regular.ttf", "notoSansArabic", fontSize);
+    LayoutProcessor.setRunDirectionRtl(notoSansArabic);
+
+```
+
 ### 3. Step: Further processing 
 Process the document or form as usual.
 
