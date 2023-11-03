@@ -17,17 +17,17 @@ The processing of text in other languages and scripts using this approach should
 to try it and share the results.
 
 ## Usage
-### 1. Step: Enable advanced glyph layout
+### 1. Step: Enable advanced glyph layout using kerning and ligatures
 ```
 import com.lowagie.text.pdf.LayoutProcessor;
 ...
-    LayoutProcessor.enable();
+    LayoutProcessor.enableKernLiga();
 ```
 Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
 
 Optionally it is possible to provide a different text direction for the whole text
 ```
-    LayoutProcessor.enable(java.awt.Font.LAYOUT_RIGHT_TO_LEFT);
+    LayoutProcessor.enableKernLiga(java.awt.Font.LAYOUT_RIGHT_TO_LEFT);
 ```
 
 
