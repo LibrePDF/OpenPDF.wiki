@@ -8,12 +8,12 @@ Add below dependencies along with OpenPDF for enabling typographic rule processi
            <dependency>
                <groupId>org.apache.xmlgraphics</groupId>
                <artifactId>fop</artifactId>
-                <version>2.3</version>
+                <version>2.9</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.xmlgraphics</groupId>
                 <artifactId>xmlgraphics-commons</artifactId>
-                <version>2.3</version>
+                <version>2.9</version>
            </dependency>
 
 ```
