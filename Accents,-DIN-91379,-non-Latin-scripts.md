@@ -23,7 +23,6 @@ import com.lowagie.text.pdf.LayoutProcessor;
 ...
     LayoutProcessor.enableKernLiga();
 ```
-Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
 
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
@@ -33,6 +32,7 @@ a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
     FontFactory.register(fontFileName, "sans");
     Font font = FontFactory.getFont("sans", BaseFont.IDENTITY_H, fontSize);
 ```
+Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
 Optionally you can specify the text direction per font.
 ```
     Font notoSansArabic = getFont(fontDir+"noto/NotoSansArabic-Regular.ttf", "notoSansArabic", fontSize);
