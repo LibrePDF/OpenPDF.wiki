@@ -25,11 +25,6 @@ import com.lowagie.text.pdf.LayoutProcessor;
 ```
 Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
 
-Optionally it is possible to provide a different text direction for the whole text
-```
-    LayoutProcessor.enableKernLiga(java.awt.Font.LAYOUT_RIGHT_TO_LEFT);
-```
-
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
