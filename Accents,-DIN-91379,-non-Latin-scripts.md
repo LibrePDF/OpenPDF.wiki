@@ -17,11 +17,15 @@ The processing of text in other languages and scripts using this approach should
 to try it and share the results.
 
 ## Usage
-### 1. Step: Enable advanced glyph layout using kerning and ligatures
+### 1. Step: Enable advanced glyph layout using kerning and ligatures (since 1.3.31)
 ```
 import com.lowagie.text.pdf.LayoutProcessor;
 ...
-    LayoutProcessor.enableKernLiga();
+    LayoutProcessor.enableKernLiga(); // since 1.3.31
+```
+For versions before 1.3.31 kerning and ligatures are not supported.
+```
+    LayoutProcessor.enable(); // before 1.3.31
 ```
 
 ### 2. Step: Provide an OpenType font
