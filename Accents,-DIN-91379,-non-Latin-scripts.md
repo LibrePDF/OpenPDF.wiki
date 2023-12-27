@@ -32,9 +32,10 @@ For versions before 1.3.31 kerning and ligatures are not supported.
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
 ```
-    String fontFileName = "com/lowagie/examples/fonts/NotoSans-Regular.ttf";
-    FontFactory.register(fontFileName, "sans");
-    Font font = FontFactory.getFont("sans", BaseFont.IDENTITY_H, fontSize);
+    float fontSize = 12.0f;
+    String fontDir = "com/lowagie/examples/fonts/";
+    FontFactory.register(fontDir+"noto/NotoSans-Regular.ttf", "notoSans");
+    Font notoSans = FontFactory.getFont("notoSans", BaseFont.IDENTITY_H, true, fontSize);
 ```
 Java's <code>Bidi</code>-class is used to deduce the text direction for each chunk of text.
 Optionally you can specify the text direction per font.
