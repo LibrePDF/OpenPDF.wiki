@@ -4,6 +4,9 @@
 
 One goal of LibrePDF is to maintain compatibility with iText, to be a drop-in replacement of iText.
 
+OpenPDF 2.0.0 removed some deprecated methods, please review the JavaDoc for methods available in various versions: 
+[OpenPDF JavaDoc](https://javadoc.io/doc/com.github.librepdf/openpdf/latest/com.github.librepdf.openpdf/module-summary.html)
+
 But compatibility is not always possible, so we collect all changes you need to do in your code:
 
 ## Changes needed in your code
