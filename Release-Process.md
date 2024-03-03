@@ -79,7 +79,7 @@ Assuming you have the repository installed and you're able to build it successfu
 
 First, make a staging release
 
-```sh
+```shell
 mvn clean deploy
 ```
 
