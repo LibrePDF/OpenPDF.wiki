@@ -1,5 +1,7 @@
 # How to publish a release of LibrePDF/OpenPDF to Maven Central
 
+Full documentation from OSSRH: https://central.sonatype.org/publish/publish-maven
+
 ## Prerequisites
 
 To be able to deploy the new artifacts to maven central, you need a JIRA account in Sonatype. And with that you can publish the artifacts on OSSRH (OSS Repository Hosting). As the artifacts need to be PGP signed, you also need a working infrastructure for doing this with PGP/GPG.
