@@ -80,7 +80,7 @@ Assuming you have the repository installed and you're able to build it successfu
 First, make a staging release
 
 ```shell
-mvn clean deploy
+mvn clean deploy -Prelease
 ```
 
 If this runs without errors, go to https://oss.sonatype.org/#stagingRepositories to review the staging release (you will need to login with your JIRA account). If everything looks good, you can publish the release with:
