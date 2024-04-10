@@ -1,34 +1,13 @@
 [OpenPDF Tutorial](Tutorial)
 
-Hello world with OpenPDF: [HelloWorld.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/general/HelloWorld.java)
+Run a "Hello, World!" program that creates a PDF with `PdfWriter`.
 
-```java
-public class HelloWorld {
-    /**
-     * Generates a PDF file with the text 'Hello World'
-     */
-    public static void main(String[] args) {
+## Example
 
-        // step 1: creation of a document-object
-        Document document = new Document();
-        try {
-            // step 2:
-            // we create a writer that listens to the document
-            // and directs a PDF-stream to a file
-            PdfWriter.getInstance(document, new FileOutputStream("HelloWorld.pdf"));
+See
+[HelloWorld](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/general/HelloWorld.java)
+in the
+[pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
-            // step 3: we open the document
-            document.open();
-            // step 4: we add a paragraph to the document
-            document.add(new Paragraph("Hello World"));
-        } catch (DocumentException de) {
-            System.err.println(de.getMessage());
-        } catch (IOException ioe) {
-            System.err.println(ioe.getMessage());
-        }
-
-        // step 5: we close the document
-        document.close();
-    }
-}
-```
+1. Create a file named `HelloWorld.pdf` in the current directory.
+2. Write the text "Hello World".
