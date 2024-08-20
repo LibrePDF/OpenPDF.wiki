@@ -31,6 +31,7 @@ For versions before 1.3.31 kerning and ligatures are not supported.
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
 a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
+If no OpenType font is provided, LayoutProcessor will do nothing.
 ```
     float fontSize = 12.0f;
     String fontDir = "com/lowagie/examples/fonts/";
