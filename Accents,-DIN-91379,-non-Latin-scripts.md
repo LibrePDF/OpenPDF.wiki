@@ -17,7 +17,8 @@ The processing of text in other languages and scripts using this approach should
 to try it and share the results.
 
 ## Usage
-### 1. Step: Enable advanced glyph layout using kerning and ligatures (since 1.3.31)
+### 1. Step: Enable advanced glyph layout
+You can enable advanced glyph layout, kerning and ligatures in one step.
 ```
 import com.lowagie.text.pdf.LayoutProcessor;
 ...
