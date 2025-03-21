@@ -23,10 +23,14 @@ import com.lowagie.text.pdf.LayoutProcessor;
 ...
     LayoutProcessor.enableKernLiga(); // since 1.3.31
 ```
+Using kerning and ligatures is optional.
+```
+    LayoutProcessor.enable();
+    LayoutProcessor.setKerning();  // optional, since 1.3.31
+    LayoutProcessor.setLigatures(); // optional, since 1.3.31
+```
 For versions before 1.3.31 kerning and ligatures are not supported.
-```
-    LayoutProcessor.enable(); // before 1.3.31
-```
+
 
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
