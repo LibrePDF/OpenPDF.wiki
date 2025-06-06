@@ -32,6 +32,9 @@ Using kerning and ligatures is optional.
 ```
 For versions before 1.3.31 kerning and ligatures are not supported.
 
+LayoutProcessor is designed that `enable()`, `enableKernLiga()`, `setKerning()` and `setLigatures()` are called only once. 
+It is not designed to be enabled, disabled and enabled again.
+
 
 ### 2. Step: Provide an OpenType font
 Provide an OpenType font containing the necessary characters and positioning information, e.g.
