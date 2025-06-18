@@ -12,9 +12,9 @@ This step is only needed once.
 
 If you don't already have a Sonatype JIRA login, then [register to create a new account](https://central.sonatype.org/register/central-portal/#create-an-account). You will need then to create an access token to upload files to the Central Portal Repository.
 
-Currently, [@asturio](https://github.com/asturio), [@andreasrosdal](https://github.com/andreasrosdal), [@tlxtellef](https://github.com/tlxtellef)[^1] and [@bengolder](https://github.com/bengolder)[^1] are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
+Currently, [@asturio](https://github.com/asturio), [@andreasrosdal](https://github.com/andreasrosdal), [@tlxtellef](https://github.com/tlxtellef)<sup>[1](#inactive)</sup> and [@bengolder](https://github.com/bengolder)<sup>[1](#inactive)</sup> are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
 
-[^1]: Backup-User, is not active.
+[^inactive]: Backup-User, is not active.
 
 #### Configuring maven
 After you have an user at sonatype you should create an access token (username/password, no the same as your login), so maven can use this to upload files to Central Portal. Your token can be added to your `.m2/settings.xml`:
@@ -61,5 +61,8 @@ This step is only needed once, and every time you create a new GPG key.
 	... where `3806A4CD` is the ID of your public key. It will take 5-30 minutes for the key to become available on the server.
 
 6. Create a local settings file so that the maven gpg plugin can use your key to sign files. For example, make a file at `~/.m2/settings.xml` with [similar contents to this example](https://gist.github.com/bengolder/0239819c38a3c89d5eaac49b5e791cfc) and replace the example JIRA login information and gpg passphrase with your JIRA login and gpg passphrase.
+
+***
+<a name="inactive">1</a>:  Backup-User, is not active.
 
 
