@@ -14,8 +14,6 @@ If you don't already have a Sonatype JIRA login, then [register to create a new 
 
 Currently, [@asturio](https://github.com/asturio), [@andreasrosdal](https://github.com/andreasrosdal), [@tlxtellef](https://github.com/tlxtellef)<sup>[1](#inactive)</sup> and [@bengolder](https://github.com/bengolder)<sup>[1](#inactive)</sup> are the only users authorized to publish new releases. If you'd like to help us publish releases, let us know. This repository wouldn't exist without the generous help of newcomers. New contributors are welcome. :)
 
-[^inactive]: Backup-User, is not active.
-
 #### Configuring maven
 After you have an user at sonatype you should create an access token (username/password, no the same as your login), so maven can use this to upload files to Central Portal. Your token can be added to your `.m2/settings.xml`:
 ```xml
