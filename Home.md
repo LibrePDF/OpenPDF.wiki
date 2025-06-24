@@ -6,8 +6,8 @@ Check out the [tutorial](https://github.com/LibrePDF/OpenPDF/wiki/Tutorial)
 
 **Openpdf modules:**  
 [Openpdf-html](Openpdf‐html)  
-[Openpdf‐renderer](Openpdf‐renderer)
-[Kotlin](Kotlin)
+[Openpdf‐renderer](Openpdf‐renderer)  
+[Kotlin](Kotlin)  
 
 We welcome contributions from other developers. Please feel free to submit pull-requests and bugreports to this GitHub repository. 
 
