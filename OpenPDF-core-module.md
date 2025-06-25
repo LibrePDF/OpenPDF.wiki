@@ -14,4 +14,4 @@ This module is required by most other modules in the project, such as:
 - [`pdf-renderer`](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-renderer): for rendering PDF pages to images
 - [`openpdf-swing`](https://github.com/LibrePDF/OpenPDF/tree/master/openpdf-swing): for GUI-based PDF viewing using Swing
 
-📁 Source: [`openpdf/`](https://github.com/LibrePDF/OpenPDF/tree/master/openpdf)
+Source: [`openpdf/`](https://github.com/LibrePDF/OpenPDF/tree/master/openpdf)
