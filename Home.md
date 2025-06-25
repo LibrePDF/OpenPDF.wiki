@@ -5,6 +5,7 @@ OpenPDF is a Java library for creating and editing PDF files with a LGPL and MPL
 Check out the [tutorial](https://github.com/LibrePDF/OpenPDF/wiki/Tutorial)
 
 **Openpdf modules:**  
+[OpenPDF](OpenPDF-core-module)
 [Openpdf-html](Openpdf‐html)  
 [Openpdf‐renderer](Openpdf‐renderer)  
 [Kotlin](Kotlin)  
