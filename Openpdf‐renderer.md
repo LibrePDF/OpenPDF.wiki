@@ -3,6 +3,7 @@ OpenPDF-renderer
 
 OpenPDF-renderer is a Java library for rendering PDF files as images.
 
+Forked from https://github.com/katjas/PDFrenderer
 
 Examples:
 ========
