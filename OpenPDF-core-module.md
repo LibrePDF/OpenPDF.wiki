@@ -1,6 +1,6 @@
 ## OpenPDF Core Module
 
-[OpenPDF](https://github.com/LibrePDF/OpenPDF) is a free and open-source Java library for creating and manipulating PDF files. It is licensed under the LGPL and MPL, and is based on iText 2.1.7 (AGPL-free).
+[OpenPDF](https://github.com/LibrePDF/OpenPDF) is a free and open-source Java library for creating and manipulating PDF files. It is licensed under the LGPL and MPL.
 
 The `openpdf` module is the **main core module** of the library. It contains the essential classes for PDF creation, reading, and modification, including:
 
