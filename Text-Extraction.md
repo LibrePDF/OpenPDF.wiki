@@ -5,7 +5,7 @@ Extract text with `TextExtraction`.
 ## Example
 
 See
-[TextExtraction](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/TextExtraction.java)
+[TextExtraction](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/TextExtraction.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
