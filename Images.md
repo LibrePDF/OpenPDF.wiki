@@ -5,7 +5,7 @@ Create a PDF that contains images with `Image` utility methods.
 ## Example
 
 See
-[Images](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/images/Images.java)
+[Images](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/images/Images.java )
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
