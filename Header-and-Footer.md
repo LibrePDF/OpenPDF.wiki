@@ -5,7 +5,7 @@ Create headers and footers with `PdfPageEventHelper`.
 ## Example
 
 See
-[HeaderAndFooter](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/HeaderAndFooter.java)
+[HeaderAndFooter](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/HeaderAndFooter.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
