@@ -5,7 +5,7 @@ Run a "Hello, World!" program that creates a PDF with `PdfWriter`.
 ## Example
 
 See
-[HelloWorld](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/general/HelloWorld.java)
+[HelloWorld](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/general/HelloWorld.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
