@@ -5,7 +5,7 @@ Create tables with `PdfPTable`.
 ## Example
 
 See
-[Tables](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/tables/pdfptable/Tables.java)
+[Tables](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/tables/pdfptable/Tables.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
