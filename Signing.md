@@ -5,7 +5,7 @@ Cryptographically sign a PDF.
 ## Example
 
 See
-[Signing](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/Signing.java)
+[Signing](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/Signing.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
