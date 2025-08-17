@@ -5,7 +5,7 @@ Create paragraphs of text with `Paragraph`, `Chunk` and `Phrase`.
 ## Example
 
 See
-[Paragraphs](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/com/lowagie/examples/objects/Paragraphs.java)
+[Paragraphs](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/objects/Paragraphs.java)
 in the
 [pdf-toolbox](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox):
 
