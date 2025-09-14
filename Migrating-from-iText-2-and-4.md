@@ -4,6 +4,8 @@
 
 One goal of LibrePDF is to maintain compatibility with iText, to be a drop-in replacement of iText.
 
+OpenPDF 3.0.0 changed the package name of OpenPDF from com.lowagie to org.openpdf. So when migrating from itext to openpdf the import statements in the code must be changed.
+
 OpenPDF 2.0.0 removed some deprecated methods, please review the JavaDoc for methods available in various versions: 
 [OpenPDF JavaDoc](https://javadoc.io/doc/com.github.librepdf/openpdf/latest/)
 
