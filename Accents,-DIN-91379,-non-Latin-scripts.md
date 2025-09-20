@@ -23,7 +23,7 @@ to try it and share the results.
 import org.openpdf.text.pdf.LayoutProcessor
 ...
     LayoutProcessor.enable();
-´´´
+```
 Optionally you can enable kerning and ligatures.
 ```
     LayoutProcessor.setKerning();  
