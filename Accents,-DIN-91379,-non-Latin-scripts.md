@@ -4,6 +4,7 @@ it is necessary to compute the correct positioning of the glyphs and code this p
 PDF file.
 
 OpenPDF can process such texts starting with release 1.3.24.
+This page describes the usage for release 3.0.0 and newer.
 
 Internally OpenPDF uses Java2D builtin routines for glyph layout, reordering and substitution. 
 For Java 9 and newer these routines rely on the HarfBuzz shaping library.
@@ -18,21 +19,22 @@ to try it and share the results.
 
 ## Usage
 ### 1. Step: Enable advanced glyph layout
-You can enable advanced glyph layout, kerning and ligatures in one step.
 ```
-import com.lowagie.text.pdf.LayoutProcessor;
+import org.openpdf.text.pdf.LayoutProcessor
 ...
-    LayoutProcessor.enableKernLiga(); // since 1.3.31
-```
-Using kerning and ligatures is optional.
-```
     LayoutProcessor.enable();
-    LayoutProcessor.setKerning();  // optional, since 1.3.31
-    LayoutProcessor.setLigatures(); // optional, since 1.3.31
+´´´
+Optionally you can enable kerning and ligatures.
 ```
-For versions before 1.3.31 kerning and ligatures are not supported.
+    LayoutProcessor.setKerning();  
+    LayoutProcessor.setLigatures();
+```
+You can also enable advanced glyph layout, kerning and ligatures in one step.
+```
+    LayoutProcessor.enableKernLiga(); 
+```
 
-LayoutProcessor is designed that `enable()`, `enableKernLiga()`, `setKerning()` and `setLigatures()` are called only once. 
+LayoutProcessor is designed that `enable()`, `enableKernLiga()`, `setKerning()` and `setLigatures()` are called only once at the start.
 It is not designed to be enabled, disabled and enabled again.
 
 
@@ -42,7 +44,7 @@ a font from the [Google Noto fonts.](https://www.google.com/get/noto/)
 If no OpenType font is provided, LayoutProcessor will do nothing.
 ```
     float fontSize = 12.0f;
-    String fontDir = "com/lowagie/examples/fonts/";
+    String fontDir = "org/openpdf/examples/fonts/";
     FontFactory.register(fontDir+"noto/NotoSans-Regular.ttf", "notoSans");
     Font notoSans = FontFactory.getFont("notoSans", BaseFont.IDENTITY_H, true, fontSize);
 ```
@@ -59,19 +61,19 @@ Process the document or form as usual.
 
 ## Examples
 ### Producing a document
-[GlyphLayoutDocumentDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentDin91379.java)
+[GlyphLayoutDocumentDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/fonts/GlyphLayoutDocumentDin91379.java)
 
 ### Processing a form
-[GlyphLayoutFormDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutFormDin91379.java)
+[GlyphLayoutFormDin91379.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/fonts/GlyphLayoutFormDin91379.java)
 
 ### Producing a document with bidirectional text
-[GlyphLayoutDocumentBidi.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidi.java)
+[GlyphLayoutDocumentBidi.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/fonts/GlyphLayoutDocumentBidi.java)
 
 ### Specify direction per font
-[GlyphLayoutDocumentBidiPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentBidiPerFont.java)
+[GlyphLayoutDocumentBidiPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/fonts/GlyphLayoutDocumentBidiPerFont.java)
 
 ### Specify kerning and ligatures per font
-[GlyphLayoutDocumentKernLigaPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/1.3.32/pdf-toolbox/src/test/java/com/lowagie/examples/fonts/GlyphLayoutDocumentKernLigaPerFont.java)
+[GlyphLayoutDocumentKernLigaPerFont.java](https://github.com/LibrePDF/OpenPDF/blob/master/pdf-toolbox/src/test/java/org/openpdf/examples/fonts/GlyphLayoutDocumentKernLigaPerFont.java)
 
 ## References
 1. [DIN 91379 (English Wikipedia)](https://en.wikipedia.org/wiki/DIN_91379)
