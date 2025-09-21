@@ -4,7 +4,7 @@ it is necessary to compute the correct positioning of the glyphs and code this p
 PDF file.
 
 OpenPDF can process such texts starting with release 1.3.24.
-This page describes the usage for release 3.0.0 and newer.
+This page describes the usage for release 3.0.0 and newer, for old releases see [Accents, DIN 91379, non Latin scripts (2025-06-06)](https://github.com/LibrePDF/OpenPDF/wiki/Accents,-DIN-91379,-non-Latin-scripts/5d4f967472cc1459cb484adfa86e4ad1db19b8cc).
 
 Internally OpenPDF uses Java2D builtin routines for glyph layout, reordering and substitution. 
 For Java 9 and newer these routines rely on the HarfBuzz shaping library.
