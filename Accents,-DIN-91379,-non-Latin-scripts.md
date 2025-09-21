@@ -11,7 +11,7 @@ For Java 9 and newer these routines rely on the HarfBuzz shaping library.
 
 ## DIN 91379
 We tested this approach with letters conforming to "DIN 91379: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM" (and the predecessor DIN SPEC 91379) which describes a subset of Unicode consisting mainly of
-Latin letters and diacritic signs. This standard will be mandatory for the data exchange of the German administration with citizens and businesses from Nov. 2024.
+Latin letters and diacritic signs. This standard is mandatory for the data exchange of the German administration with citizens and businesses since Nov. 2024.
 
 ## Non-Latin scripts
 The processing of text in other languages and scripts using this approach should be possible, you are invited
