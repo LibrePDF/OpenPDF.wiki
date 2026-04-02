@@ -1,5 +1,7 @@
-## New Version
+## A New Version is in work
 A new version is in work, see https://github.com/LibrePDF/OpenPDF/pull/1519 and https://github.com/vk-github18/vk-public/blob/main/Accents,-DIN-91379,-non-Latin-scripts.md.
+
+This is the description of the current version.
 
 ## Correct positioning of accents
 To process text containing letters composed of multiple Unicode glyphs e.g. letters with accents,
