@@ -1,3 +1,6 @@
+## New Version
+A new version is in work, see https://github.com/LibrePDF/OpenPDF/pull/1519 and https://github.com/vk-github18/vk-public/blob/main/Accents,-DIN-91379,-non-Latin-scripts.md.
+
 ## Correct positioning of accents
 To process text containing letters composed of multiple Unicode glyphs e.g. letters with accents,
 it is necessary to compute the correct positioning of the glyphs and code this positions into the resulting
