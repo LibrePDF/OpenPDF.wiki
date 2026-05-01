@@ -116,7 +116,7 @@ is thrown. All fonts have to be loaded with `GlyphLayoutManager.loadFont`.
 ## FopGlyphProcessor
 
 `GlyphLayoutManager` and [`FopGlyphProcessor`](https://github.com/LibrePDF/OpenPDF/wiki/Multi-byte-character-language-support-with-TTF-fonts) can't be used together, you have to decide for one of them.
-If you use `GlyphLayoutProcessor`, `FopGlyphProcessor` is switched off using `document.setGlyphSubstitutionEnabled()`.
+If you use `GlyphLayoutProcessor`, `FopGlyphProcessor` is switched off using `document.setGlyphSubstitutionEnabled(false)`.
 This call disables `FopGlyphProcessor`, and its functionality like glyph substitution and more will be provided by `GlyphLayoutManager`.
 
 ## Examples
