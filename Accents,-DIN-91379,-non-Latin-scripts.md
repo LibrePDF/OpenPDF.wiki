@@ -107,7 +107,7 @@ or it is not an OpenType font.
 The constructor of `GlyphLayoutManager` throws an `IllegalStateException`
 if `LayoutProcessor` is enabled. Don't use the deprecated `LayoutProcessor`!
 
-If a font is used that has not been loaded `GlyphLayoutManager.loadFont` throws an `UnsupportedOperationException`
+If a font is used that has not been loaded `GlyphLayoutManager.loadFont` an `UnsupportedOperationException`
 is thrown. All fonts have to be loaded with `GlyphLayoutManager.loadFont`.
 
 ## LayoutProcessor
