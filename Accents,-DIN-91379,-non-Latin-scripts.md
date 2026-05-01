@@ -52,7 +52,7 @@ with ".ttf" or ".otf".
         GlyphLayoutManager glyphLayoutManager  = new GlyphLayoutManager();
         // Provide the input source
         inputSource = ... ;
-        Font sans = glyphLayoutManager.loadFont(NotoSans-Regular.ttf", inputSource, fontSize);
+        Font sans = glyphLayoutManager.loadFont("NotoSans-Regular.ttf", inputSource, fontSize);
 ```
 If an error occurs while loading a font, a `GlyphLayoutFontManager.FontLoadException` is thrown.
 
@@ -71,7 +71,7 @@ You can also use the following form:
             PdfWriter writer = PdfWriter.getInstance(document, Files.newOutputStream(Paths.get(fileName)));
             
             document.open();
-            document.add(new Chunk("A̋ C̀ C̄ C̆ C̈ C̕ C̣ C̦ C̨̆ D̂ F̀ F̄ G̀ H̄ H̦ H̱ J́ J̌ K̀ K̂ K̄ K̇ K̕ K̛ K̦ K͟H K͟h, serif));
+            document.add(new Chunk("A̋ C̀ C̄ C̆ C̈ C̕ C̣ C̦ C̨̆ D̂ F̀ F̄ G̀ H̄ H̦ H̱ J́ J̌ K̀ K̂ K̄ K̇ K̕ K̛ K̦ K͟H K͟h", serif));
             // ...
         }
 ```
