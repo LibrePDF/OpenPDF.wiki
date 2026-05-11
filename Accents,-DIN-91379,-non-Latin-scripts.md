@@ -198,7 +198,7 @@ Show letters and symbols from the Unicode Supplementary Multilingual Plane,
 
 ## Open source OpenType fonts
 1. [Google Noto fonts.](https://www.google.com/get/noto/), [Latin, Greek, Cyrillic at GitHub](https://github.com/notofonts/latin-greek-cyrillic)
-2. [Noto Arimo](https://github.com/notofonts/Arimo)
+2. [Arimo](https://github.com/googlefonts/Arimo)
 3. [Sudo coding font](https://www.kutilek.de/sudo-font/)
 
 ## References
