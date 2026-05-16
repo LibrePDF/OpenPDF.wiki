@@ -1,4 +1,4 @@
-# Accents, DIN 91379, non Latin scripts, glyph layout
+# Accents, DIN 91379, complex scripts, glyph layout
 
 ## Correct positioning of accents
 To process text containing letters composed of multiple Unicode glyphs e.g. letters with accents,
@@ -17,7 +17,7 @@ Since `Java 9` these routines rely on the `HarfBuzz` shaping library.
 ## DIN 91379
 We tested this approach with letters conforming to "DIN 91379: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM" (and the predecessor DIN SPEC 91379) which describes a subset of Unicode consisting mainly of Latin letters and diacritic signs. This standard is mandatory for the data exchange of the German administration with citizens and businesses since Nov. 2024.
 
-## Non-Latin scripts
+## Complex scripts
 The processing of text in other languages, bidirectional and complex scripts using this approach is possible, you are invited
 to try it and share the results.
 
@@ -31,7 +31,7 @@ multithreading environment processing multiple documents in separate threads.
 Provide an OpenType font containing the necessary characters and positioning information, see below
 for some open source fonts.
 If no OpenType font is provided, GlyphLayoutManager will throw an exception.
-```
+```java
 	
 	import org.openpdf.text.pdf.GlyphLayoutManager;
 ...
@@ -44,7 +44,7 @@ If no OpenType font is provided, GlyphLayoutManager will throw an exception.
 ```
 You can also load the font from an input source. You have to supply a name for loading the font that ends
 with ".ttf" or ".otf".
-```
+```java
 	
 	import org.openpdf.text.pdf.GlyphLayoutManager;
 ...
@@ -58,14 +58,14 @@ If an error occurs while loading a font, a `GlyphLayoutFontManager.FontLoadExcep
 
 ### 2. Step: Enable advanced glyph layout
 You enable advanced glyph layout by registering the glyphLayoutManager with the Document.
-```
+```java
         try (Document document = new Document().setGlyphLayoutManager(glyphLayoutManager)) {
         	
         // proceed as usual
         }
 ```        
 You can also use the following form:
-```
+```java
         try (Document document = new Document()) {
             document.setGlyphLayoutManager(glyphLayoutManager);
             PdfWriter writer = PdfWriter.getInstance(document, Files.newOutputStream(Paths.get(fileName)));
@@ -81,14 +81,14 @@ You can also use the following form:
 Optionally you can set the default `GlyphLayoutManager` font options before loading the fonts.
 These options are used for all fonts loaded with this `GlyphLayoutManager`.
 
-```
+```java
         GlyphLayoutManager glyphLayoutManager  =
                 new GlyphLayoutManager().setDefaultFontOptions(new FontOptions().setKerningOn().setLigaturesOn());
 ```        
 
 #### Options per font
 If you want to use different options, you can set the font options per font while loading the font.
-```
+```java
         Font serifKerning = glyphLayoutManager.loadFont(fontDir + "noto/NotoSerif-Regular.ttf", 
                 fontSize, new FontOptions().setKerningOn());
         Font serifLigatures = glyphLayoutManager.loadFont(fontDir + "noto/NotoSerif-Regular.ttf", 
@@ -118,6 +118,37 @@ is thrown. All fonts have to be loaded with `GlyphLayoutManager.loadFont`.
 `GlyphLayoutManager` and [`FopGlyphProcessor`](https://github.com/LibrePDF/OpenPDF/wiki/Multi-byte-character-language-support-with-TTF-fonts) can't be used together, you have to decide for one of them.
 If you use `GlyphLayoutProcessor`, `FopGlyphProcessor` is switched off using `document.setGlyphSubstitutionEnabled(false)`.
 This call disables `FopGlyphProcessor`, and its functionality like glyph substitution and more will be provided by `GlyphLayoutManager`.
+
+## Usage for HTML files (since Version 3.05)
+In addition to the default process for OpenPDF-html you have to create a `GlyphLayoutManager`,
+load the fonts with `GlyphLayoutManager` and register the `GlyphLayoutManager` with the `ITextRenderer`.
+
+```java
+    public void test() throws Exception {
+        var htmlFilename = "GlyphLayoutHtmlExample.html";
+        var inputStream = this.getClass().getResourceAsStream(htmlFilename);
+        var documentBuilder = DocumentBuilderFactory.newInstance().newDocumentBuilder();
+        var document = documentBuilder.parse(inputStream);
+
+        var glyphLayoutManager = new GlyphLayoutManager();
+        var fontResolver = new ITextFontResolver();
+
+        loadFont(glyphLayoutManager, fontResolver, "Arimo-Regular.ttf", 12.0f,
+                "fonts/arimo/Arimo-Regular.ttf");
+        loadFont(glyphLayoutManager, fontResolver, "Arimo-Bold.ttf", 12.0f,
+                "fonts/arimo/Arimo-Bold.ttf");
+
+        var pdfFilename = "GlyphLayoutHtmlExample.pdf";
+        try (var outputStream = new FileOutputStream(pdfFilename)) {
+            var renderer = new ITextRenderer(fontResolver);
+            renderer.setDocument(document);
+            renderer.setGlyphLayoutManager(glyphLayoutManager);
+            renderer.layout();
+            renderer.createPDF(outputStream);
+        }
+        System.out.println("PDF created: " + pdfFilename);
+    }
+```
 
 ## Examples
 ### Producing a document
@@ -194,6 +225,14 @@ Show letters and symbols from the Unicode Supplementary Multilingual Plane,
 [GlyphLayoutWithImage.java](https://github.com/LibrePDF/OpenPDF/tree/master/pdf-toolbox/src/test/java/org/openpdf/examples/glyphlayout/GlyphLayoutWithImage.java)
 
 [GlyphLayoutWithImage.pdf](https://github.com/user-attachments/files/26327030/GlyphLayoutWithImage.pdf)
+
+### Use GlyphLayoutManager with an HTML file (since Version 3.05)
+
+[GlyphLayoutHtmlTest.java](https://github.com/LibrePDF/OpenPDF/blob/test-2026-05-14/openpdf-html/src/test/java/org/openpdf/pdf/GlyphLayoutHtmlExample.java)
+
+[GlyphLayoutHtmlTest.html](https://github.com/LibrePDF/OpenPDF/blob/test-2026-05-14/openpdf-html/src/test/resources/org/openpdf/pdf/GlyphLayoutHtmlExample.html)
+
+[GlyphLayoutHtmlExample.pdf](https://github.com/user-attachments/files/27773303/GlyphLayoutHtmlExample.pdf)
 
 
 ## Open source OpenType fonts
