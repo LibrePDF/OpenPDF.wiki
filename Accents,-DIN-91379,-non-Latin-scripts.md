@@ -148,6 +148,16 @@ load the fonts with `GlyphLayoutManager` and register the `GlyphLayoutManager` w
         }
         System.out.println("PDF created: " + pdfFilename);
     }
+
+   private void loadFont(GlyphLayoutManager glyphLayoutManager, ITextFontResolver fontResolver, String fontName,
+            float fontSize, String fontResourcePath) throws IOException, GlyphLayoutFontManager.FontLoadException {
+        var fontUrl = this.getClass().getResource(fontResourcePath);
+        Objects.requireNonNull(fontUrl, "Font not found: " + fontResourcePath);
+        try (var fontStream = fontUrl.openStream()) {
+            var font = glyphLayoutManager.loadFont(fontName, fontStream, fontSize);
+            fontResolver.addFont(font.getBaseFont(), fontUrl.getFile(), null);
+        }
+    }
 ```
 
 ## Examples
