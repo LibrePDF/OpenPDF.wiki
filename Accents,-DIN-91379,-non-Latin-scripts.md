@@ -228,14 +228,14 @@ Show letters and symbols from the Unicode Supplementary Multilingual Plane,
 
 ### Use GlyphLayoutManager with an HTML file (since Version 3.05)
 
-[GlyphLayoutHtmlTest.java](https://github.com/LibrePDF/OpenPDF/blob/test-2026-05-14/openpdf-html/src/test/java/org/openpdf/pdf/GlyphLayoutHtmlExample.java)
+[GlyphLayoutHtmlTest.java](https://github.com/LibrePDF/OpenPDF/tree/master/openpdf-html/src/test/java/org/openpdf/pdf/GlyphLayoutHtmlExample.java)
 
-[GlyphLayoutHtmlTest.html](https://github.com/LibrePDF/OpenPDF/blob/test-2026-05-14/openpdf-html/src/test/resources/org/openpdf/pdf/GlyphLayoutHtmlExample.html)
+[GlyphLayoutHtmlTest.html](https://github.com/LibrePDF/OpenPDF/tree/master/openpdf-html/src/test/resources/org/openpdf/pdf/GlyphLayoutHtmlExample.html)
 
-[GlyphLayoutHtmlExample.pdf](https://github.com/user-attachments/files/27773303/GlyphLayoutHtmlExample.pdf)
+[GlyphLayoutHtmlExample.pdf](https://github.com/user-attachments/files/27858856/GlyphLayoutHtmlExample.pdf)
 
 
-## Open source OpenType fonts
+## Open source OpenType/TrueType fonts
 1. [Google Noto fonts.](https://www.google.com/get/noto/), [Latin, Greek, Cyrillic at GitHub](https://github.com/notofonts/latin-greek-cyrillic)
 2. [Arimo](https://github.com/googlefonts/Arimo)
 3. [Sudo coding font](https://www.kutilek.de/sudo-font/)
