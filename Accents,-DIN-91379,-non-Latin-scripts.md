@@ -12,7 +12,7 @@ For release 3.0.3 using (the now deprecated) `LayoutProcessor` see [Accents, DIN
 for older releases see [Accents, DIN 91379, non Latin scripts (2025-06-06)](https://github.com/LibrePDF/OpenPDF/wiki/Accents,-DIN-91379,-non-Latin-scripts/5d4f967472cc1459cb484adfa86e4ad1db19b8cc).
 
 Internally OpenPDF uses `Java2D` builtin routines for glyph layout, reordering and substitution.
-Since `Java 9` these routines rely on the `HarfBuzz` shaping library.
+Since `Java 9` these routines rely on the [`HarfBuzz`](https://github.com/harfbuzz/harfbuzz) shaping library.
 
 ## DIN 91379
 We tested this approach with letters conforming to "DIN 91379: Characters and defined character sequences in Unicode for the electronic processing of names and data exchange in Europe, with CD-ROM" (and the predecessor DIN SPEC 91379) which describes a subset of Unicode consisting mainly of Latin letters and diacritic signs. This standard is mandatory for the data exchange of the German administration with citizens and businesses since Nov. 2024.
