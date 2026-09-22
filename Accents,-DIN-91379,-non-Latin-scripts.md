@@ -96,6 +96,11 @@ If you want to use different options, you can set the font options per font whil
         Font serifKerningLigatures = glyphLayoutManager.loadFont(fontDir + "noto/NotoSerif-Regular.ttf", 
                 fontSize, new FontOptions().setKerningOn().setLigaturesOn());
 ```
+### ActualText
+To add the correct Unicode letters to the PDF for correct text extraction and screen readers for better accessibility, you can use the following option:
+```
+    glyphLayoutManager.setWriteActualText(true);
+```
 
 ## Exceptions
 ### Checked Exceptions
